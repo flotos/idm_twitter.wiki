@@ -18,4 +18,19 @@ We decided to use Google API which allows us to get the coordinates of a country
 Twitter's API is needed because our goal is to get some tweets
 
 
-# DSL Grammar Explanations
+# DSL Grammar Specifications
+We need to declare lists of hashtags and countries, and reuse them to generate multiple maps.
+This is why we chose to make those lists instantiable.
+Then, a query is made to create a map.
+
+This is an example of this grammar : 
+
+```
+tags presidents [ #trump:blue, #hillary:green ]
+tags hockeyTeams [ #sharks:blue, #otter:red ]
+
+countries northAmerica [ country USA, country Canada ]
+
+map USElection displays presidents in northAmerica
+map hockeyTrend displays hockeyTeams in northAmerica
+```
