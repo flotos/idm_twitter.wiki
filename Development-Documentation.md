@@ -21,11 +21,9 @@ After the choice of XText, Java is the natural environment to use it.
 ### Github
 Github is a stable and efficient git host and gather multiple productivity tools and most of our team knew how to use it.
 
-### Google API
-We decided to use Google API to get the coordinates of a country from its name, as the Twitter API requires geo-coordinates.
-
-### Twitter API
-Twitter's API is needed to gather the hashtags frequencies to compare.
+### APIs
+* Google map and geolocalisation : We decided to use Google API to get the coordinates of a country from its name, as the Twitter API requires geo-coordinates.
+* Twitter : Twitter's API is needed to gather the hashtags frequencies to compare.
 
 ### Web technologies
 * D3, three.js: Efficient vector-based displays with multiple map libraries and templates available.
