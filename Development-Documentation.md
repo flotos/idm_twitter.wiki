@@ -27,6 +27,10 @@ We decided to use Google API to get the coordinates of a country from its name, 
 ### Twitter API
 Twitter's API is needed to gather the hashtags frequencies to compare.
 
+### Web technologies
+* D3, three.js: Efficient vector-based displays with multiple map libraries and templates available.
+* Firebase: Easy real-time database with wrapper for Java and Javascript. Allows to place listeners on the database.
+
 # DSL Grammar Specifications
 We need to declare lists of hashtags and countries, and reuse them to generate multiple maps.
 This is why we chose to make those lists instantiable.
