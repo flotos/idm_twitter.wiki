@@ -19,4 +19,3 @@ Twitter's API is needed because our goal is to get some tweets
 
 
 # DSL Grammar Explanations
-We use lists of hashtags and countries 
